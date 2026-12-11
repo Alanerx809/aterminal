@@ -1,0 +1,25 @@
+# Foldery budowania CMake
+build/
+cmake-build-*/
+out/
+
+# Skompilowane pliki wykonywalne i biblioteki dynamiczne (pluginy)
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+
+# Lokalne pliki konfiguracyjne i pobrane wtyczki użytkownika
+configs/
+plugins/bin/
+*.cfg
+
+# Pliki edytorów i systemu
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
